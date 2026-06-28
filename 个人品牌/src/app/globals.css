@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(125, 211, 252, 0.36), transparent 28%),
+    radial-gradient(circle at 80% 12%, rgba(196, 181, 253, 0.34), transparent 24%),
+    radial-gradient(circle at 50% 72%, rgba(186, 230, 253, 0.28), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #eef6ff 48%, #f8fbff 100%);
+  color: #0f172a;
+  font-family:
+    Arial,
+    "Microsoft YaHei",
+    "PingFang SC",
+    sans-serif;
+}
+
+::selection {
+  background: rgba(14, 165, 233, 0.24);
+  color: #0f172a;
+}
+
+@layer utilities {
+  .bg-ai-grid {
+    background-image:
+      linear-gradient(rgba(14, 165, 233, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(124, 58, 237, 0.08) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .glass-card {
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    background: rgba(255, 255, 255, 0.62);
+    box-shadow: 0 24px 80px rgba(15, 23, 42, 0.1);
+    backdrop-filter: blur(24px);
+  }
+
+  .glass-soft {
+    border: 1px solid rgba(255, 255, 255, 0.68);
+    background: rgba(255, 255, 255, 0.48);
+    box-shadow: 0 16px 46px rgba(59, 130, 246, 0.08);
+    backdrop-filter: blur(20px);
+  }
+
+  .section-eyebrow {
+    color: #0284c7;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
